@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "939726354008",
+    "project_id": "trendingnews-55c1d",
+    "storage_bucket": "trendingnews-55c1d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939726354008:android:035f39a0697609ba367c2d",
+        "android_client_info": {
+          "package_name": "com.trendingnewss.trendingnewss"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "939726354008-2phdt6m9m9v8as3sel1qnpo0bcj2tb1u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7tE1gbI-5Woy69UZFrZeLiONNXGMxPpU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "939726354008-2phdt6m9m9v8as3sel1qnpo0bcj2tb1u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
